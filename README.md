@@ -1,5 +1,4 @@
-# College-management-system-
-It ensures college students details like Mark, attendance, results it manages fees structure and staff student attendance 
+# College Management System 🎓
 
 A web application to manage the full administration of a college.
 
@@ -34,7 +33,36 @@ A web application to manage the full administration of a college.
 - Secure Access via Session Management
 
 ### How To Run?
-1. Turn ON Apache + MySQL in XAMPP
-2. Import the database in phpMyAdmin
-3. Open `localhost/college-management-system` in the browser
+
+**1. Install XAMPP**
+Download and install XAMPP from https://www.apachefriends.org
+
+**2. Move Project Folder**
+Copy the project folder to:
+C:\xampp\htdocs\college-management-system
+
+**3. Start XAMPP**
+Open XAMPP Control Panel and Start Apache and MySQL
+
+**4. Create Database**
+Open browser and go to:
+localhost/phpmyadmin
+
+Create a new database named:
+college_db
+
+**5. Import Database**
+Click on Import > Choose File > Select database.sql from project folder > Click Go
+
+**6. Check Database Connection**
+Open config.php / db.php and check:
+$con = mysqli_connect("localhost", "root", "", "college_db");
+
+**7. Run Project**
+Open browser and go to:
+localhost/college-management-system
+
+**Default Login:**
+Username: admin
+Password: admin123
 
